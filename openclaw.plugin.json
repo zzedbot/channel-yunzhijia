@@ -1,0 +1,36 @@
+{
+  "id": "yunzhijia",
+  "name": "金蝶云之家",
+  "description": "金蝶云之家 (YunzhiJia) 消息渠道插件",
+  "channels": ["yunzhijia"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "accounts": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object",
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "name": { "type": "string" },
+            "appId": { "type": "string", "description": "云之家应用 ID" },
+            "appSecret": { "type": "string", "description": "云之家应用密钥" },
+            "token": { "type": "string", "description": "消息接收 Token" },
+            "encodingAesKey": { "type": "string", "description": "消息加密密钥" },
+            "webhookPath": { "type": "string", "description": "Webhook 路径" },
+            "webhookPort": { "type": "integer", "minimum": 1, "maximum": 65535 },
+            "webhookHost": { "type": "string" }
+          },
+          "required": ["appId", "appSecret", "token"]
+        }
+      }
+    }
+  },
+  "uiHints": {
+    "accounts": {
+      "label": "账户配置",
+      "description": "支持多账户配置"
+    }
+  }
+}

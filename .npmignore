@@ -1,0 +1,16 @@
+# NPM ignore files
+node_modules/
+dist/
+*.log
+.env
+.openclaw/
+.git/
+.gitignore
+*.md
+!README.md
+docs/
+src/
+test-webhook.sh
+tsconfig.json
+*.bak
+recordings/

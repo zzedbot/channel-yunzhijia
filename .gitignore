@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+.env
+.openclaw/
+
+# 备份文件
+*.bak
+*.backup
+
+# 录制文件
+recordings/
+
+# 临时文件
+*.tmp
+*.temp
